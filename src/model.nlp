@@ -1,0 +1,1985 @@
+{
+  "settings": {
+    "languages": [
+      "en",
+      "id"
+    ],
+    "forceNER": true,
+    "tag": "nlp",
+    "threshold": 0.5,
+    "autoLoad": true,
+    "autoSave": true,
+    "modelFileName": "model.nlp",
+    "executeActionsBeforeAnswers": false,
+    "calculateSentiment": true
+  },
+  "nluManager": {
+    "settings": {
+      "tag": "nlu-manager"
+    },
+    "locales": [
+      "en",
+      "id"
+    ],
+    "languageNames": {},
+    "domainManagers": {
+      "en": {
+        "settings": {
+          "locale": "en",
+          "trainByDomain": false,
+          "tag": "domain-manager-en",
+          "nluByDomain": {
+            "default": {
+              "className": "NeuralNlu",
+              "settings": {}
+            }
+          },
+          "useStemDict": true
+        },
+        "stemDict": {
+          "hello": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hey": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "greet": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hello,there": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hey,there": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hi,there": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "good,morn": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "afternoon,good": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "even,good": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "howdi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "up,what": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "is,up,what": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "are,how,you": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "are,how,thing": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "go,how,is,it": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "been,have,how,you": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "meet,pleas,to,you": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "meet,nice,to,you": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "good,see,to,you": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "long,no,see,time": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "a,been,it,while": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "buddi,hey": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "yo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hi,ya": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "friend,hello": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "morn": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "afternoon": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "even": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "goe,how,it": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "are,do,how,you": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "new,what": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "is,new,what": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "howdi,partner": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "sup": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "great,see,to,you": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "love,meet,to,you": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "welcom": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "comput,hello": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "bot,hi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "assist,hello": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "comput,hey": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "bot,hey": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "anybodi,home": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "anyon,is,there": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hello,world": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "everyon,hi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "guy,hey": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "day,good": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "morn,of,the,top": {
+            "intent": "greetings",
+            "domain": "default"
+          }
+        },
+        "intentDict": {
+          "greetings": "default"
+        },
+        "sentences": [
+          {
+            "domain": "default",
+            "utterance": "hello",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hi",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hey",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "greetings",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hello there",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hey there",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hi there",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "good morning",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "good afternoon",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "good evening",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "howdy",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "whats up",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "what is up",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "how are you",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "how are things",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "how is it going",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "how have you been",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "pleased to meet you",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "nice to meet you",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "good to see you",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "long time no see",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "its been a while",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hey buddy",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "yo",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hi ya",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hello friend",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "morning",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "afternoon",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "evening",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "how goes it",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "how are you doing",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "whats new",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "what is new",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "howdy partner",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "sup",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "great to see you",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "lovely to meet you",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "welcome",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hello computer",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hi bot",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hello assistant",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hey computer",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hey bot",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "anybody home",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "is anyone there",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hello world",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hi everyone",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hey guys",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "good day",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "top of the morning",
+            "intent": "greetings"
+          }
+        ],
+        "domains": {
+          "master_domain": {
+            "settings": {
+              "locale": "en",
+              "tag": "nlu-en",
+              "keepStopwords": true,
+              "nonefeatureValue": 1,
+              "nonedeltaMultiplier": 1.2,
+              "spellCheck": false,
+              "spellCheckDistance": 1,
+              "filterZeros": true,
+              "log": true
+            },
+            "features": {
+              "hello": 1,
+              "hi": 1,
+              "hey": 1,
+              "greet": 1,
+              "there": 1,
+              "good": 1,
+              "morn": 1,
+              "afternoon": 1,
+              "even": 1,
+              "howdi": 1,
+              "what": 1,
+              "up": 1,
+              "is": 1,
+              "how": 1,
+              "are": 1,
+              "you": 1,
+              "thing": 1,
+              "it": 1,
+              "go": 1,
+              "have": 1,
+              "been": 1,
+              "pleas": 1,
+              "to": 1,
+              "meet": 1,
+              "nice": 1,
+              "see": 1,
+              "long": 1,
+              "time": 1,
+              "no": 1,
+              "a": 1,
+              "while": 1,
+              "buddi": 1,
+              "yo": 1,
+              "ya": 1,
+              "friend": 1,
+              "goe": 1,
+              "do": 1,
+              "new": 1,
+              "partner": 1,
+              "sup": 1,
+              "great": 1,
+              "love": 1,
+              "welcom": 1,
+              "comput": 1,
+              "bot": 1,
+              "assist": 1,
+              "anybodi": 1,
+              "home": 1,
+              "anyon": 1,
+              "world": 1,
+              "everyon": 1,
+              "guy": 1,
+              "day": 1,
+              "top": 1,
+              "of": 1,
+              "the": 1
+            },
+            "intents": {
+              "greetings": 1
+            },
+            "intentFeatures": {
+              "greetings": {
+                "hello": 1,
+                "hi": 1,
+                "hey": 1,
+                "greet": 1,
+                "there": 1,
+                "good": 1,
+                "morn": 1,
+                "afternoon": 1,
+                "even": 1,
+                "howdi": 1,
+                "what": 1,
+                "up": 1,
+                "is": 1,
+                "how": 1,
+                "are": 1,
+                "you": 1,
+                "thing": 1,
+                "it": 1,
+                "go": 1,
+                "have": 1,
+                "been": 1,
+                "pleas": 1,
+                "to": 1,
+                "meet": 1,
+                "nice": 1,
+                "see": 1,
+                "long": 1,
+                "time": 1,
+                "no": 1,
+                "a": 1,
+                "while": 1,
+                "buddi": 1,
+                "yo": 1,
+                "ya": 1,
+                "friend": 1,
+                "goe": 1,
+                "do": 1,
+                "new": 1,
+                "partner": 1,
+                "sup": 1,
+                "great": 1,
+                "love": 1,
+                "welcom": 1,
+                "comput": 1,
+                "bot": 1,
+                "assist": 1,
+                "anybodi": 1,
+                "home": 1,
+                "anyon": 1,
+                "world": 1,
+                "everyon": 1,
+                "guy": 1,
+                "day": 1,
+                "top": 1,
+                "of": 1,
+                "the": 1
+              }
+            },
+            "featuresToIntent": {
+              "hello": [
+                "greetings"
+              ],
+              "hi": [
+                "greetings"
+              ],
+              "hey": [
+                "greetings"
+              ],
+              "greet": [
+                "greetings"
+              ],
+              "there": [
+                "greetings"
+              ],
+              "good": [
+                "greetings"
+              ],
+              "morn": [
+                "greetings"
+              ],
+              "afternoon": [
+                "greetings"
+              ],
+              "even": [
+                "greetings"
+              ],
+              "howdi": [
+                "greetings"
+              ],
+              "what": [
+                "greetings"
+              ],
+              "up": [
+                "greetings"
+              ],
+              "is": [
+                "greetings"
+              ],
+              "how": [
+                "greetings"
+              ],
+              "are": [
+                "greetings"
+              ],
+              "you": [
+                "greetings"
+              ],
+              "thing": [
+                "greetings"
+              ],
+              "it": [
+                "greetings"
+              ],
+              "go": [
+                "greetings"
+              ],
+              "have": [
+                "greetings"
+              ],
+              "been": [
+                "greetings"
+              ],
+              "pleas": [
+                "greetings"
+              ],
+              "to": [
+                "greetings"
+              ],
+              "meet": [
+                "greetings"
+              ],
+              "nice": [
+                "greetings"
+              ],
+              "see": [
+                "greetings"
+              ],
+              "long": [
+                "greetings"
+              ],
+              "time": [
+                "greetings"
+              ],
+              "no": [
+                "greetings"
+              ],
+              "a": [
+                "greetings"
+              ],
+              "while": [
+                "greetings"
+              ],
+              "buddi": [
+                "greetings"
+              ],
+              "yo": [
+                "greetings"
+              ],
+              "ya": [
+                "greetings"
+              ],
+              "friend": [
+                "greetings"
+              ],
+              "goe": [
+                "greetings"
+              ],
+              "do": [
+                "greetings"
+              ],
+              "new": [
+                "greetings"
+              ],
+              "partner": [
+                "greetings"
+              ],
+              "sup": [
+                "greetings"
+              ],
+              "great": [
+                "greetings"
+              ],
+              "love": [
+                "greetings"
+              ],
+              "welcom": [
+                "greetings"
+              ],
+              "comput": [
+                "greetings"
+              ],
+              "bot": [
+                "greetings"
+              ],
+              "assist": [
+                "greetings"
+              ],
+              "anybodi": [
+                "greetings"
+              ],
+              "home": [
+                "greetings"
+              ],
+              "anyon": [
+                "greetings"
+              ],
+              "world": [
+                "greetings"
+              ],
+              "everyon": [
+                "greetings"
+              ],
+              "guy": [
+                "greetings"
+              ],
+              "day": [
+                "greetings"
+              ],
+              "top": [
+                "greetings"
+              ],
+              "of": [
+                "greetings"
+              ],
+              "the": [
+                "greetings"
+              ]
+            },
+            "neuralNetwork": {
+              "settings": {
+                "locale": "en",
+                "tag": "nlu-en",
+                "keepStopwords": true,
+                "nonefeatureValue": 1,
+                "nonedeltaMultiplier": 1.2,
+                "spellCheck": false,
+                "spellCheckDistance": 1,
+                "filterZeros": true,
+                "log": true
+              },
+              "features": [
+                "hello",
+                "hi",
+                "hey",
+                "greet",
+                "there",
+                "good",
+                "morn",
+                "afternoon",
+                "even",
+                "howdi",
+                "what",
+                "up",
+                "is",
+                "how",
+                "are",
+                "you",
+                "thing",
+                "it",
+                "go",
+                "have",
+                "been",
+                "pleas",
+                "to",
+                "meet",
+                "nice",
+                "see",
+                "long",
+                "time",
+                "no",
+                "a",
+                "while",
+                "buddi",
+                "yo",
+                "ya",
+                "friend",
+                "goe",
+                "do",
+                "new",
+                "partner",
+                "sup",
+                "great",
+                "love",
+                "welcom",
+                "comput",
+                "bot",
+                "assist",
+                "anybodi",
+                "home",
+                "anyon",
+                "world",
+                "everyon",
+                "guy",
+                "day",
+                "top",
+                "of",
+                "the"
+              ],
+              "intents": [
+                "greetings"
+              ],
+              "perceptrons": [
+                [
+                  1.568886160850525,
+                  1.6065657138824463,
+                  1.5906866788864136,
+                  1.7905699014663696,
+                  0.2318868190050125,
+                  0.2936711311340332,
+                  1.603369951248169,
+                  1.6180838346481323,
+                  1.6222127676010132,
+                  1.7116271257400513,
+                  1.0756325721740723,
+                  0.5425428748130798,
+                  0.28558549284935,
+                  0.8134907484054565,
+                  0.48424988985061646,
+                  0.522632896900177,
+                  0.4841287136077881,
+                  0.6571851372718811,
+                  -0.015352076850831509,
+                  0.036084603518247604,
+                  0.4001716673374176,
+                  0.2050975263118744,
+                  0.48477745056152344,
+                  0.5841404795646667,
+                  0.21032562851905823,
+                  0.3735925555229187,
+                  0.47281381487846375,
+                  0.47281381487846375,
+                  0.47281381487846375,
+                  0.36466386914253235,
+                  0.36466386914253235,
+                  0.23734702169895172,
+                  1.8346754312515259,
+                  0.21786952018737793,
+                  0.27628272771835327,
+                  0.3074493110179901,
+                  -0.0768875703215599,
+                  0.5373907089233398,
+                  0.12069014459848404,
+                  1.7972429990768433,
+                  0.4394242763519287,
+                  0.17201721668243408,
+                  1.7866665124893188,
+                  0.20025472342967987,
+                  0.1813528835773468,
+                  0.22792217135429382,
+                  0.9008615612983704,
+                  0.9008615612983704,
+                  1.099273920059204,
+                  0.215243399143219,
+                  0.15879064798355103,
+                  0.1763410121202469,
+                  1.293614149093628,
+                  0.05772189050912857,
+                  0.05772189050912857,
+                  0.05772189050912857,
+                  12.524850157928688
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "id": {
+        "settings": {
+          "locale": "id",
+          "trainByDomain": false,
+          "tag": "domain-manager-id",
+          "nluByDomain": {
+            "default": {
+              "className": "NeuralNlu",
+              "settings": {}
+            }
+          },
+          "useStemDict": true
+        },
+        "stemDict": {
+          "halo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hai": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "helo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hei": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "assalamualaikum": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "sampurasun": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "kulanuwun": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "pagi,selamat": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "selamat,siang": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "selamat,sore": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "malam,selamat": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "jelang,selamat,siang,sore": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "apa,kabar": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "bagaimana,kabar": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "gimana,kabar": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "pagi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "siang": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "sore": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "malam": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "halo,juga": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hai,juga": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "oi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "woi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hallo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "misi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "halo,min": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "admin,halo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "bot,hai": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "bot,halo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "asisten,halo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "dunia,pagi": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "halo,semua": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hai,teman-tem": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "bro,hei": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "bro,halo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "halo,sis": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "hai,sis": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "guys,halo": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "guys,hai": {
+            "intent": "greetings",
+            "domain": "default"
+          },
+          "halo,kak": {
+            "intent": "greetings",
+            "domain": "default"
+          }
+        },
+        "intentDict": {
+          "greetings": "default"
+        },
+        "sentences": [
+          {
+            "domain": "default",
+            "utterance": "halo",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hai",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "helo",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hei",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "assalamualaikum",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "sampurasun",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "kulanuwun",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "selamat pagi",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "selamat siang",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "selamat sore",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "selamat malam",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "selamat siang menjelang sore",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "apa kabar",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "bagaimana kabarnya",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "gimana kabarnya",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "pagi",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "siang",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "sore",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "malam",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo juga",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hai juga",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "oi",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "woi",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hallo",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "permisi",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo min",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo admin",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hai bot",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo bot",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo asisten",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "pagi dunia",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo semuanya",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hai teman-teman",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hei bro",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo bro",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo sis",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hai sis",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo guys",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "hai guys",
+            "intent": "greetings"
+          },
+          {
+            "domain": "default",
+            "utterance": "halo kak",
+            "intent": "greetings"
+          }
+        ],
+        "domains": {
+          "master_domain": {
+            "settings": {
+              "locale": "id",
+              "tag": "nlu-id",
+              "keepStopwords": true,
+              "nonefeatureValue": 1,
+              "nonedeltaMultiplier": 1.2,
+              "spellCheck": false,
+              "spellCheckDistance": 1,
+              "filterZeros": true,
+              "log": true
+            },
+            "features": {
+              "halo": 1,
+              "hai": 1,
+              "helo": 1,
+              "hei": 1,
+              "assalamualaikum": 1,
+              "sampurasun": 1,
+              "kulanuwun": 1,
+              "selamat": 1,
+              "pagi": 1,
+              "siang": 1,
+              "sore": 1,
+              "malam": 1,
+              "jelang": 1,
+              "apa": 1,
+              "kabar": 1,
+              "bagaimana": 1,
+              "gimana": 1,
+              "juga": 1,
+              "oi": 1,
+              "woi": 1,
+              "hallo": 1,
+              "misi": 1,
+              "min": 1,
+              "admin": 1,
+              "bot": 1,
+              "asisten": 1,
+              "dunia": 1,
+              "semua": 1,
+              "teman-tem": 1,
+              "bro": 1,
+              "sis": 1,
+              "guys": 1,
+              "kak": 1
+            },
+            "intents": {
+              "greetings": 1
+            },
+            "intentFeatures": {
+              "greetings": {
+                "halo": 1,
+                "hai": 1,
+                "helo": 1,
+                "hei": 1,
+                "assalamualaikum": 1,
+                "sampurasun": 1,
+                "kulanuwun": 1,
+                "selamat": 1,
+                "pagi": 1,
+                "siang": 1,
+                "sore": 1,
+                "malam": 1,
+                "jelang": 1,
+                "apa": 1,
+                "kabar": 1,
+                "bagaimana": 1,
+                "gimana": 1,
+                "juga": 1,
+                "oi": 1,
+                "woi": 1,
+                "hallo": 1,
+                "misi": 1,
+                "min": 1,
+                "admin": 1,
+                "bot": 1,
+                "asisten": 1,
+                "dunia": 1,
+                "semua": 1,
+                "teman-tem": 1,
+                "bro": 1,
+                "sis": 1,
+                "guys": 1,
+                "kak": 1
+              }
+            },
+            "featuresToIntent": {
+              "halo": [
+                "greetings"
+              ],
+              "hai": [
+                "greetings"
+              ],
+              "helo": [
+                "greetings"
+              ],
+              "hei": [
+                "greetings"
+              ],
+              "assalamualaikum": [
+                "greetings"
+              ],
+              "sampurasun": [
+                "greetings"
+              ],
+              "kulanuwun": [
+                "greetings"
+              ],
+              "selamat": [
+                "greetings"
+              ],
+              "pagi": [
+                "greetings"
+              ],
+              "siang": [
+                "greetings"
+              ],
+              "sore": [
+                "greetings"
+              ],
+              "malam": [
+                "greetings"
+              ],
+              "jelang": [
+                "greetings"
+              ],
+              "apa": [
+                "greetings"
+              ],
+              "kabar": [
+                "greetings"
+              ],
+              "bagaimana": [
+                "greetings"
+              ],
+              "gimana": [
+                "greetings"
+              ],
+              "juga": [
+                "greetings"
+              ],
+              "oi": [
+                "greetings"
+              ],
+              "woi": [
+                "greetings"
+              ],
+              "hallo": [
+                "greetings"
+              ],
+              "misi": [
+                "greetings"
+              ],
+              "min": [
+                "greetings"
+              ],
+              "admin": [
+                "greetings"
+              ],
+              "bot": [
+                "greetings"
+              ],
+              "asisten": [
+                "greetings"
+              ],
+              "dunia": [
+                "greetings"
+              ],
+              "semua": [
+                "greetings"
+              ],
+              "teman-tem": [
+                "greetings"
+              ],
+              "bro": [
+                "greetings"
+              ],
+              "sis": [
+                "greetings"
+              ],
+              "guys": [
+                "greetings"
+              ],
+              "kak": [
+                "greetings"
+              ]
+            },
+            "neuralNetwork": {
+              "settings": {
+                "locale": "id",
+                "tag": "nlu-id",
+                "keepStopwords": true,
+                "nonefeatureValue": 1,
+                "nonedeltaMultiplier": 1.2,
+                "spellCheck": false,
+                "spellCheckDistance": 1,
+                "filterZeros": true,
+                "log": true
+              },
+              "features": [
+                "halo",
+                "hai",
+                "helo",
+                "hei",
+                "assalamualaikum",
+                "sampurasun",
+                "kulanuwun",
+                "selamat",
+                "pagi",
+                "siang",
+                "sore",
+                "malam",
+                "jelang",
+                "apa",
+                "kabar",
+                "bagaimana",
+                "gimana",
+                "juga",
+                "oi",
+                "woi",
+                "hallo",
+                "misi",
+                "min",
+                "admin",
+                "bot",
+                "asisten",
+                "dunia",
+                "semua",
+                "teman-tem",
+                "bro",
+                "sis",
+                "guys",
+                "kak"
+              ],
+              "intents": [
+                "greetings"
+              ],
+              "perceptrons": [
+                [
+                  1.4817668199539185,
+                  1.5074787139892578,
+                  1.6990545988082886,
+                  1.594492793083191,
+                  1.6773821115493774,
+                  1.6653536558151245,
+                  1.6527650356292725,
+                  0.1447003036737442,
+                  1.4766454696655273,
+                  1.3417110443115234,
+                  1.3304240703582764,
+                  1.5117461681365967,
+                  -0.9577653408050537,
+                  0.408723920583725,
+                  1.2236640453338623,
+                  0.4101393222808838,
+                  0.4106801450252533,
+                  0.11040017008781433,
+                  1.582804560661316,
+                  1.567123293876648,
+                  1.5510833263397217,
+                  1.5347121953964233,
+                  0.12881100177764893,
+                  0.13016723096370697,
+                  0.09257305413484573,
+                  0.1337641179561615,
+                  0.20694176852703094,
+                  0.13621488213539124,
+                  0.08904500305652618,
+                  0.07042054831981659,
+                  0.10980276763439178,
+                  0.11238321661949158,
+                  0.13902802765369415,
+                  12.68756235418248
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "intentDomains": {},
+    "extraSentences": [
+      [
+        "en",
+        "hello"
+      ],
+      [
+        "en",
+        "hi"
+      ],
+      [
+        "en",
+        "hey"
+      ],
+      [
+        "en",
+        "greetings"
+      ],
+      [
+        "en",
+        "hello there"
+      ],
+      [
+        "en",
+        "hey there"
+      ],
+      [
+        "en",
+        "hi there"
+      ],
+      [
+        "en",
+        "good morning"
+      ],
+      [
+        "en",
+        "good afternoon"
+      ],
+      [
+        "en",
+        "good evening"
+      ],
+      [
+        "en",
+        "howdy"
+      ],
+      [
+        "en",
+        "whats up"
+      ],
+      [
+        "en",
+        "what is up"
+      ],
+      [
+        "en",
+        "how are you"
+      ],
+      [
+        "en",
+        "how are things"
+      ],
+      [
+        "en",
+        "how is it going"
+      ],
+      [
+        "en",
+        "how have you been"
+      ],
+      [
+        "en",
+        "pleased to meet you"
+      ],
+      [
+        "en",
+        "nice to meet you"
+      ],
+      [
+        "en",
+        "good to see you"
+      ],
+      [
+        "en",
+        "long time no see"
+      ],
+      [
+        "en",
+        "its been a while"
+      ],
+      [
+        "en",
+        "hey buddy"
+      ],
+      [
+        "en",
+        "yo"
+      ],
+      [
+        "en",
+        "hi ya"
+      ],
+      [
+        "en",
+        "hello friend"
+      ],
+      [
+        "en",
+        "morning"
+      ],
+      [
+        "en",
+        "afternoon"
+      ],
+      [
+        "en",
+        "evening"
+      ],
+      [
+        "en",
+        "how goes it"
+      ],
+      [
+        "en",
+        "how are you doing"
+      ],
+      [
+        "en",
+        "whats new"
+      ],
+      [
+        "en",
+        "what is new"
+      ],
+      [
+        "en",
+        "howdy partner"
+      ],
+      [
+        "en",
+        "sup"
+      ],
+      [
+        "en",
+        "great to see you"
+      ],
+      [
+        "en",
+        "lovely to meet you"
+      ],
+      [
+        "en",
+        "welcome"
+      ],
+      [
+        "en",
+        "hello computer"
+      ],
+      [
+        "en",
+        "hi bot"
+      ],
+      [
+        "en",
+        "hello assistant"
+      ],
+      [
+        "en",
+        "hey computer"
+      ],
+      [
+        "en",
+        "hey bot"
+      ],
+      [
+        "en",
+        "anybody home"
+      ],
+      [
+        "en",
+        "is anyone there"
+      ],
+      [
+        "en",
+        "hello world"
+      ],
+      [
+        "en",
+        "hi everyone"
+      ],
+      [
+        "en",
+        "hey guys"
+      ],
+      [
+        "en",
+        "good day"
+      ],
+      [
+        "en",
+        "top of the morning"
+      ],
+      [
+        "id",
+        "halo"
+      ],
+      [
+        "id",
+        "hai"
+      ],
+      [
+        "id",
+        "helo"
+      ],
+      [
+        "id",
+        "hei"
+      ],
+      [
+        "id",
+        "assalamualaikum"
+      ],
+      [
+        "id",
+        "sampurasun"
+      ],
+      [
+        "id",
+        "kulanuwun"
+      ],
+      [
+        "id",
+        "selamat pagi"
+      ],
+      [
+        "id",
+        "selamat siang"
+      ],
+      [
+        "id",
+        "selamat sore"
+      ],
+      [
+        "id",
+        "selamat malam"
+      ],
+      [
+        "id",
+        "selamat siang menjelang sore"
+      ],
+      [
+        "id",
+        "apa kabar"
+      ],
+      [
+        "id",
+        "bagaimana kabarnya"
+      ],
+      [
+        "id",
+        "gimana kabarnya"
+      ],
+      [
+        "id",
+        "pagi"
+      ],
+      [
+        "id",
+        "siang"
+      ],
+      [
+        "id",
+        "sore"
+      ],
+      [
+        "id",
+        "malam"
+      ],
+      [
+        "id",
+        "halo juga"
+      ],
+      [
+        "id",
+        "hai juga"
+      ],
+      [
+        "id",
+        "oi"
+      ],
+      [
+        "id",
+        "woi"
+      ],
+      [
+        "id",
+        "hallo"
+      ],
+      [
+        "id",
+        "permisi"
+      ],
+      [
+        "id",
+        "halo min"
+      ],
+      [
+        "id",
+        "halo admin"
+      ],
+      [
+        "id",
+        "hai bot"
+      ],
+      [
+        "id",
+        "halo bot"
+      ],
+      [
+        "id",
+        "halo asisten"
+      ],
+      [
+        "id",
+        "pagi dunia"
+      ],
+      [
+        "id",
+        "halo semuanya"
+      ],
+      [
+        "id",
+        "hai teman-teman"
+      ],
+      [
+        "id",
+        "hei bro"
+      ],
+      [
+        "id",
+        "halo bro"
+      ],
+      [
+        "id",
+        "halo sis"
+      ],
+      [
+        "id",
+        "hai sis"
+      ],
+      [
+        "id",
+        "halo guys"
+      ],
+      [
+        "id",
+        "hai guys"
+      ],
+      [
+        "id",
+        "halo kak"
+      ]
+    ]
+  },
+  "ner": {
+    "settings": {
+      "tag": "ner",
+      "entityPreffix": "%",
+      "entitySuffix": "%"
+    },
+    "rules": {}
+  },
+  "nlgManager": {
+    "settings": {
+      "tag": "nlg-manager"
+    },
+    "responses": {}
+  },
+  "actionManager": {
+    "settings": {
+      "tag": "action-manager"
+    },
+    "actions": {}
+  },
+  "slotManager": {}
+}
